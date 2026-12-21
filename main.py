@@ -12,7 +12,7 @@ CANDIDATES = [
         "Macerate 14 days away from heat/light; shake 10 seconds daily on days 1-7, then every other day. "
         "Test on paper days 7 and 14: coffee-vanilla lead, jasmine/orange blossom bloom mid-way, "
         "pear/pink pepper only lift the opening.\n"
-        "Safety: patch-test one spray inside the elbow, wait 24 hours, stop if irritated. "
+        "Safety: patch-test one spray on the inner elbow, wait 24 hours, stop and wash off if irritated. "
         "Follow supplier skin-use limits; external use only, avoid eyes/flames, never ingest. Label date and ingredients."
     ),
     (
